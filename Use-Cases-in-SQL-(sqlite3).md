@@ -43,21 +43,19 @@ sqlite> select count(rowid) from zettels;
 This query shows how to do a contextual search. The output is formatted such that it would be rendered in Markdown. When a term is found, we surround it with brackets and place emphasis on it.
 
 ```sql
-sqlite> select filename, snippet(zettels, '*[', ']*', ' ... ', -25, 25) as context from zettels where text match "Antikythera mechanism";
+sqlite> select filename, snippet(zettels, '*[', ']*', ' ... ', -25, 25) as context from zettels where text match "Castells";
 ```
 
-This results in a "page" that can be rendered with your favorite Markdown renderer (including a GitHub page as done here).
+```
+sqlite> select filename, snippet(zettels, '*[', ']*', ' ... ', -25, 25) as context from zettels where text match "Castells"
+   ...> ;
+20170411170205-01-Castels1-BIBnote.yaml|BibTex first note for *[Castells]*
 
-context =  ... http://history.nasa.gov/computers/[Computing].html
-Secrets of the [Antikythera] Mechanism: Session 1 (today ...
+201704171604-01-Syllabi--Sigsis-HPSS_S689.yaml| ... the Virtual Life: The Culture and Politics of Information (City
+Lights, 1995)
 
-context =  ... •
-Computer Science portal
- • [Antikythera] mechanism
- • History of [computing]
- • Information Age
- • ...
+*[Castells]*, Manual. The Information Age: Economy, Society and Culture, 3v. (Blackwell, 1996).
 
-context =  ... [computing] is longer than the history of [computing] ... [Antikythera] wreck off the Greek island of [Antikythera] ...
-
-context =  ... [computing] machinery, including an account of analogue [computing] ... on the astrolabe and [Antikythera] device (discussed in ...
+Dreyfus ...
+201704171604-01-Syllabi--Sigsis-hssc515syllabus.yaml| ... Internet
+```
