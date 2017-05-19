@@ -2,17 +2,22 @@ A note is nothing more than a YAML document. The idea of notetaking is to keep i
 
 In our current thinking, we have the following sections:
 
-title: an optional title (text)
-tags: one or more keywords (text, sequence of text, no nesting)
-mentions: one or more mentions (text, sequence of text, no nesting)
-outline: one or more items (text, sequence of text, nesting is permitted)
-dates (numeric text, sequence, must follow established historical ways of representing dates)
-text (text from the source as multiline string)
-bibtex, ris, or inline (text for the bibliographic item; will be syntax checked)
-bibkey (text, a hopefully unique identifier for referring to this source in other Zettels)
-cite: Used to cite a bibkey from the same or other notes. In addition, the citation may be represented as a list, where the first item is the bibkey and subsequent items are pages or ranges of page numbers. See below for a good example of how this will work.
-note (any additional details that you wish to hide from indexing)
+- title: an optional title (text)
+- tags: one or more keywords (text, sequence of text, no nesting)
+- mentions: one or more mentions (text, sequence of text, no nesting)
+- outline: one or more items (text, sequence of text, nesting is permitted)
+- dates (numeric text, sequence, must follow established historical ways of representing dates)
+- text (text from the source as multiline string)
+- bibtex, ris, or inline (text for the bibliographic item; will be syntax checked)
+- bibkey (text, a hopefully unique identifier for referring to this source in other Zettels)
+- cite: Used to cite a bibkey from the same or other notes. In addition, the citation may be represented as a list, where the first item is the bibkey and subsequent items are pages or ranges of page numbers. See below for a good example of how this will work.
+- note: (any additional details that you wish to hide from indexing)
+
 In most situations, freeform text is permitted. If you need to do crazy things, you must put quotes around the text so YAML can process it. However, words separated by whitespace and punctuation seems to work fine in most situations.
+
+Some fields being contemplated for the future:
+
+- todo: Indication of something to be researched in the course of preparing a particular note.
 
 These all are intended to be string data, so there are no restrictions on what can be in any field; however, we will likely limit tags, mentions, dates in some way as we go forward. Fields such as bibtex, ris, or inline are also subject to validity checking.
 
