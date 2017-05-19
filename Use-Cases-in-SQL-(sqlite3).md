@@ -46,7 +46,6 @@ This query shows how to do a contextual search. The output is formatted such tha
 sqlite> select filename, snippet(zettels, '*[', ']*', ' ... ', -25, 25) as context from zettels where text match "Castells";
 ```
 
-```
 sqlite> select filename, snippet(zettels, '*[', ']*', ' ... ', -25, 25) as context from zettels where text match "Castells"
    ...> ;
 20170411170205-01-Castels1-BIBnote.yaml|BibTex first note for *[Castells]*
@@ -58,4 +57,3 @@ Lights, 1995)
 
 Dreyfus ...
 201704171604-01-Syllabi--Sigsis-hssc515syllabus.yaml| ... Internet
-```
