@@ -1,5 +1,8 @@
 ```sql
 sqlite> select rowid,title from zettels where filename match 'Numeration';
+```
+
+```text
 2|Numbers
 3|Readings
 4|Symbols
