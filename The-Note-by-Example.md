@@ -1,5 +1,3 @@
-Test page
-
 A note is nothing more than a YAML document. The idea of notetaking is to keep it simple, so a note should make no assumptions about formatting whatsoever.
 
 In our current thinking, we have the following sections:
