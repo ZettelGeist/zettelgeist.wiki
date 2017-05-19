@@ -1,4 +1,6 @@
-A note is nothing more than a YAML document. The idea of notetaking is to keep it simple, so a note should make no assumptions about formatting whatsoever.
+A note is nothing more than a YAML document. Please note that, hereafter, we may use the terms notes, cards, and zettels rather interchangeably. We've used other systems and sometimes find ourselves using the terminology rather freely. 
+
+Anyway, the idea of notetaking is to keep it simple, so a note should make no assumptions about formatting whatsoever. In our view of the world, we should be able to introduce other fields but are hopeful that we have identified most of the important ones.
 
 In our current thinking, we have the following sections:
 
@@ -18,6 +20,14 @@ In most situations, freeform text is permitted. If you need to do crazy things, 
 Some fields being contemplated for the future:
 
 - todo: Indication of something to be researched in the course of preparing a particular note.
+
+Semantic fields:
+
+- wikipedia: the name of a Wikipedia page as it is often cited (even though many scholars pretend that they don't use it)
+- youtube: ditto
+- twitter: ditto
+
+
 
 These all are intended to be string data, so there are no restrictions on what can be in any field; however, we will likely limit tags, mentions, dates in some way as we go forward. Fields such as bibtex, ris, or inline are also subject to validity checking.
 
