@@ -55,3 +55,16 @@ Lights, 1995)
 
 Dreyfus ...
 201704171604-01-Syllabi--Sigsis-hssc515syllabus.yaml| ... Internet
+
+Using Query at Command Line
+-----------------------------
+
+Any query can be done at the command line, too.
+
+This example is a bit crazier. We are doing an FTS match on the *text* and *filename* fields (from our Zettels).
+The output will be written in "line" mode. (Query results not shown here.)
+
+```
+sqlite3 -line zettels.db 'select filename from zettels where zettels match "text:Antikythera -filename:computing";'
+```
+
