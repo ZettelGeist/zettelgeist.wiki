@@ -1,3 +1,11 @@
+# Zettel Database Use Cases
+
+## Overview
+
+Because it will be an ongoing process to make all of the needed command-line tools for various scenarios, we are working to understand the use cases by working directly with our ephemeral database. The database is nothing more than a single table that indexes *all* of YAML fields. Hereafter, when we are working with the index of Zettels, we will use the term ZDB (Zettel database).
+
+## Match the filename.
+
 ```sql
 sqlite> select rowid,title from zettels where filename match 'Numeration';
 ```
