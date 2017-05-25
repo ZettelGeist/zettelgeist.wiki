@@ -230,3 +230,36 @@ moons fork formats methodology steel fan twigs heads
 (zenv) [gkt@wilddog zettelgeist]$ ^Cthon zfind.py --database randomdata.db --find-text temperature --sho
 w-title --count$ python zfind.py --database randomdata.db --find-text temperature --show-title --count
 ```
+
+Again, we have omitted some results for conciseness.
+
+Now take a look at some of the results. Since _methodology_ appears in one of them, let's do a search to restrict the results further by searching *title* for _methodology_.
+
+```shell
+$ python zfind.py --database randomdata.db --find-text temperature --find-title methodology --count
+1 Zettels matched search
+```
+
+Now that we found a Zettel of interest (well, it's not that interesting compared to our real notes, but...) we can project some addition fields of interest:
+
+```shell
+$ python zfind.py --database randomdata.db --find-text temperature --find-title methodology --show-mentions --show-tags --count
+mentions:
+Raul,Candace,Petar,Shawnette,Darren,Camryn,Brett,Kailey
+
+tags:
+dock,reach,itineraries
+
+----------------------------------------
+
+1 Zettels matched search
+```
+
+The output you see here is slightly different than the source Zettel (note) in YAML, because we _flatten_ the lists and text for full-text searching purposes. Future work will pull up everything from the actual Zettel, mainly for pretty printing purposes.
+
+As you can see above, we were able to project different columns than what was actually matched.
+
+So this is where we stand with our tools right now. We'll be updating the docs as work progresses but this is already proving useful for organizing our notes. Feel free to follow our project for the latest developments. We also welcome Issues in the Issue Tracker.
+
+
+
