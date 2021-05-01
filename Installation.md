@@ -5,19 +5,20 @@ ZettelGeist is a Python *application* and *library*. It can be installed from Py
 
 ## Prerequisites for All Installations
 
-We support Unix/Linux, OS X using [Homebrew](https://brew.sh/), and Windows using [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+We support Unix/Linux platforms only. This includes, but is not limited to:
+- Linux/BSD systems
+- OS X using [Homebrew](https://brew.sh/)
+- Windows using [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
-Python 3 is required. We do not support Python 2 and have no plans to do so. (Sorry.)
+We require Python 3. We do not support Python 2 and have no plans to do so. (Sorry.)
 
-You must have Python `venv` support enabled. See [Creation of virtual environmetns](https://docs.python.org/3/library/venv.html).
+We encourage--and assume in this page--that you use a *virtual environment* for installing anything Python related. Owing to the variety of platforms we support, we generally avoid package managers. This allows you to avoid using root (administrative) privileges, except to set up key dependencies. In most cases, you'll never need root permission.
 
-We recommend installing [bibutils](https://sourceforge.net/p/bibutils/home/Bibutils/) and 
-[sqlite3 with full-text search](https://www.sqlite.org/fts3.html). 
-Neither is required, but we may ask you to share output from sqlite3 commands with us in bug reports.
+You must therefore have Python `venv` support enabled. See [Creation of virtual environmetns](https://docs.python.org/3/library/venv.html).
 
-Please note that ZettelGeist is a command line application built for people who prefer working with the command line, plaintext, and text editors.
+For ZettelGeist to fulfill its mission, you must have [sqlite3 with full-text search](https://www.sqlite.org/fts3.html). Most built-in versions of `sqlite3` have this in our testing, including the version distributed with OS X Homebrew.
 
-If this is not you, you will probably not like ZettelGeist. Although we are building web and desktop versions, the command-line tool will always be with us, because we do almost all of our writing in plaintext.
+Please note that ZettelGeist is a command line application built for people who prefer working with the command line, plaintext, and text editors. If this is not you, you will probably not like ZettelGeist. Although we are building web and desktop versions, the command-line tool will always be with us, because we do almost all of our writing in plaintext.
 
 ## Installation for General Users
 
