@@ -22,7 +22,7 @@ Best practices for these research activities were developed and refined long bef
 ZettelGeist merges the traditional techniques into the computer world.
 This application is the missing link between applications for managing bibliography ([Zotero](https://www.zotero.org/) is our favorite) and [plain-text workflows for scholarly writing](https://pandoc.org/MANUAL.html#citations).
 
-First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [installation](/install).
+First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [installation](Installing-the-Tools).
 Proceed from there to the [User's Guide](/gs).
 
 New to the world of plaintext writing? Start with our [GDocs Tutorial](/tutorial-GDocs).
