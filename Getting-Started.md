@@ -350,7 +350,9 @@ summary: Kansas City Royals
 
 ```shell
 (zenv) $ zfind --database mlb.db --query-string 'note:"Cubs"' --show-note
+```
 
+```yaml
 note: |
   The Chicago Cubs are an American professional baseball team based in Chicago, Illinois. The Cubs
   compete in Major League Baseball (MLB) as a member club of the National League (NL) Central
@@ -365,8 +367,6 @@ note: |
   team to play in three consecutive World Series, and the first to win it twice. Most recently,
   the Cubs won the 2016 National League Championship Series and 2016 World Series, which ended a
   71-year National League pennant drought and a 108-year World Series championship drought,
-
----
 ```
 
 To save this output, redirect standard output to a file with `>` or `>>`: 
