@@ -117,13 +117,11 @@ If this is not you, you will probably not like ZettelGeist. Although we are buil
   $ git clone https://github.com/ZettelGeist/zettelgeist
   ```
 
-4. Install ZettelGeist
+4. Install ZettelGeist. You will see a good amount of output, which varies by platform. (This is omitted to keep the docs looking beautiful.)
 
   ```shell
   $ python setup.py build install
   ```
-
-  You will see a good amount of output, which varies by platform.
 
 5. Verify the installation
 
