@@ -9,6 +9,8 @@ We support Unix/Linux, OS X using [Homebrew](https://brew.sh/), and Windows usin
 
 Python 3 is required. We do not support Python 2 and have no plans to do so. (Sorry.)
 
+You must have Python `venv` support enabled. See [Creation of virtual environmetns](https://docs.python.org/3/library/venv.html).
+
 We recommend installing [bibutils](https://sourceforge.net/p/bibutils/home/Bibutils/) and 
 [sqlite3 with full-text search](https://www.sqlite.org/fts3.html). 
 Neither is required, but we may ask you to share output from sqlite3 commands with us in bug reports.
