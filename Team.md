@@ -1,8 +1,9 @@
 # The Team
 
-- [George K. Thiruvathukal](http://luc.edu/cs/people/ftfaculty/gkt.shtml) - Professor of Computer Science at Loyola University Chicago, Design and Implementation
+- [Ian Cornelius](https://iancornelius.com/) - Associate Professor at Loyola University Chicago, Documentation and Testing
 
 - [David B. Dennis](http://luc.edu/history/people/facultydirectory/dennisdavidb.shtml) - Professor of History at Loyola University Chicago, Design and Testing
 
-- [Ian Cornelius](https://iancornelius.com/) - Associate Professor at Loyola University Chicago, Documentation and Testing
+- [George K. Thiruvathukal](http://luc.edu/cs/people/ftfaculty/gkt.shtml) - Professor of Computer Science at Loyola University Chicago, Design and Implementation
 
+- *Your name here?*
