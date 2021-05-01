@@ -1,1 +1,1 @@
-ZettelGeist - [Home](/) | [Repository](https://github.com/zettelgeist/zettelgeist)
+ZettelGeist - [Wiki Home Page](https://github.com/ZettelGeist/zettelgeist/wiki) | [Repository](https://github.com/zettelgeist/zettelgeist)
