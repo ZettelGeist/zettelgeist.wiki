@@ -1,5 +1,7 @@
 In this section, we’ll describe the tools that are needed to implement a Zettelkasten system (fully)
 
+Please note that this is subject to change (and needs some edits to reflect the current state of the system).
+
 zcreate
 -------
 
