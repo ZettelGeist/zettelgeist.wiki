@@ -6,7 +6,7 @@ ZettelGeist implements the *spirit* of ZettelKasten; the key feature of our appr
 We are inspired by [pandoc](https://pandoc.org/) and [Jekyll](https://jekyllrb.com/), systems that employ Markdown and YAML to create elegant and intricately structured documents.
 We are starting even more simply by using YAML alone, without Markdown.
 Most visitors to this site will know that [YAML](https://en.wikipedia.org/wiki/YAML) is a computer-readable data format designed to be maximally legible to humans.
-These features make YAML a perfect format for note-taking.
+These features make YAML a perfect format for basic notetaking. In ZettelGeist, YAML plays a central role for organizing the *metadata* of a Zettel, while users can include Markdown by writing YAML frontmatter at the beginning and including Markdown as the rest of the document.
 
 Suppose you want to do the following:
 
