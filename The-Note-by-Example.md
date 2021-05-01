@@ -77,3 +77,16 @@ note: Zettelgeist is a plaintext notetaking system designed for scholarly/resear
 ```
 
 It's really that simple!
+
+
+In the above example, the *new* zettel format would look like this:
+Here is a simple example of a bookmark:
+
+```markdown
+---
+title: Zettelgeist.com
+url: http://zettelgeist.com
+---
+Zettelgeist is a plaintext notetaking system designed for scholarly/research purposes.
+```
+
