@@ -2,6 +2,13 @@
 
 ZettelGeist is a plaintext note-taking system, inspired by the [ZettelKasten Method](http://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/).
 
+# How to Get Started Now
+
+First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [installation](Installing-the-Tools).
+
+Proceed from there to the [User's Guide](Using-the-Tools).
+
+
 # Related Work and Inspiration
 
 The project founders have both been interested in taking notes long before discovering ZettelKasten and have experimented with various systems. We really like the thought process behind ZettelKasten, however, and think it is ahead of its time by being *less is more* in its focus. Although ZettelGeist is a powerful system, we consider it to be an *incarnation* of a ZettelKaasten system, and there are many potential valid implementations thereof.
@@ -35,7 +42,5 @@ ZettelGeist merges the traditional techniques into the computer world.
 
 ZettelGeist is the missing link between applications for managing bibliography ([Zotero](https://www.zotero.org/) is our favorite) and [plain-text workflows for scholarly writing](https://pandoc.org/MANUAL.html#citations).
 
-First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [installation](Installing-the-Tools).
-Proceed from there to the [User's Guide](Using-the-Tools).
 
 New to the world of plaintext writing? Start with our [GDocs Tutorial](Writing-with-Google-Docs).
