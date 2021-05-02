@@ -383,30 +383,22 @@ We will assume that the database is named `index.db`.
 
 To query this database, we need some idea of its contents.
 For instance, what tags are used?
-ZettelGeist does not currently have an option to output a list of all tags in a database, but Linux users can add the following script to `~/.bashrc`:
 
-```
-# output all tags in a ZettelGeist database
-
-zdb_tags() {
-        sqlite3 $1 'select distinct(lower(tag)) from tags' | sort -f | uniq -i
-}
-```
-
-Save and close, then reload `.bashrc`:
 
 ```shell
-$ source ~/.bashrc
+(zenv) $ zfind --database index.db --get-all-tags | less
 ```
 
-This operation deactivates ZettelGeist's virtual environment.
-Source the virtual environment again and output a list of database tags with the new command `zdb_tags`:
+This will output the entire list of tags in your database.
+
+The list of tags is unique, but please keep in mind that the list is case sensitive, even though ZettelGeist itself does not distinguish tags by case. You can pipe the output to the Unix `sort` and `uniq -i` to see only the unique tags as follows:
 
 ```shell
-(zenv) $ zdb_tags index.db | less
+(zenv) $ zfind --database index.db --get-all-tags | sort | uniq -i | less
 ```
 
 To keep an incremental record of the tags used in your database, redirect this output to a new file in a git repository (perhaps the same repository that holds your zettels).
+
 The incremental record will allow you to check new tags against the existing set and spot errors and redundancies.
 
 Let's now select a tag to investigate:
