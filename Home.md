@@ -4,7 +4,7 @@ ZettelGeist is a plaintext note-taking system, inspired by the [ZettelKasten Met
 
 # Related Work and Inspiration
 
-The project founders have both been interested in taking notes long before discovering ZettelKasten and have experimented with various systems. We really like the thought process behind ZettelKasten, however, and think it is ahead of its time by being *less is more* in its focus. Although ZettelGeist is a powerful system, we consider it to be an *incarnation* of a ZettelGeist system, and there are many potential valid implementations thereof.
+The project founders have both been interested in taking notes long before discovering ZettelKasten and have experimented with various systems. We really like the thought process behind ZettelKasten, however, and think it is ahead of its time by being *less is more* in its focus. Although ZettelGeist is a powerful system, we consider it to be an *incarnation* of a ZettelKaasten system, and there are many potential valid implementations thereof.
 
 # YAML and/or Markdown
 
