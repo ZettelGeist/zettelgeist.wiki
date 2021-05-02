@@ -4,10 +4,9 @@ ZettelGeist is a plaintext note-taking system, inspired by the [ZettelKasten Met
 
 # How to Get Started Now
 
-First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [installation](Installing-the-Tools).
+First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [Installing the Tools](Installing-the-Tools).
 
-Proceed from there to the [User's Guide](Using-the-Tools).
-
+Proceed from there to [Getting Started](Getting-Started).
 
 # Related Work and Inspiration
 
