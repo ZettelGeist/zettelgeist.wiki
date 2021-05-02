@@ -436,8 +436,9 @@ The output gives the absolute path to each of the matching zettels.
 To add the tag `crypoanalysis` to each of the files, use this shell loop:
 
 ```shell
-$ for filename in $(zfind --database index.db --query-string 'tags:"Turing" & note:"Enigma"' --show-filename | grep zg-tutorial); do 
-zettel --file $filename --append-tags "crypoanalysis" --in-place
+$ for filename in $(zfind --database index.db --query-string 'tags:"Turing" & note:"Enigma"' --show-filename | grep zg-tutorial) \
+do \
+   zettel --file $filename --append-tags "crypoanalysis" --in-place \
 done 
 ```
 
