@@ -9,7 +9,7 @@ We will turn then to `zcreate`, `zimport`, and `zfind`, the tools for collecting
 # Prerequisites
 
 This user's guide assumes that you have installed ZettelGeist and confirmed its tools are available in a Python virtual environment.
-See the [Installation](/install) page for instructions. 
+See the [Installing the Tools](Installing-the-Tools) page for instructions. 
 You must source the virtual environment to use ZettelGeist.
 We will assume that your virtual environment is named `zenv`.
 
