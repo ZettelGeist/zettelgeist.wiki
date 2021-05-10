@@ -22,6 +22,11 @@ Please [Install ZettelGeist](Installing-the-Tools) before spending any more time
 Beyond the native capabilities ZettelGeist offers for working with our zettel format, there are times when we want to inspect the raw YAML metadata and extract it for other purposes. The [yq](http://mikefarah.github.io/yq/) (YAML Query) project is a go-to project for achieving this.
 - For OS X, just `brew install yq`
 - For Ubuntu Linux, you can use `sudo snap install yq`.  
-- For Windows/WSL2, you should follow the instructions on the `yq` pages above. You will want to follow the instructions for [installing from PPA](http://mikefarah.github.io/yq/#on-ubuntu-1604-or-higher-from-debian-package).  Unfortunately, the `snap` install does not work on WSL 2.
+- For Windows/WSL2, unfortunately, snaps are not supported out of box. The easiest way is to grab a link to the latest release and put it in `/usr/local/bin`, which should be in your PATH.
 
+```
+$ wget -O yq https://github.com/mikefarah/yq/releases/download/v4.8.0/yq_linux_amd64
+$ chmod +x yq
+$ sudo mv yq /usr/local/bin
+```
 
