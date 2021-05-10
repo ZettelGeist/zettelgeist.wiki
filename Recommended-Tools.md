@@ -27,6 +27,6 @@ Beyond the native capabilities ZettelGeist offers for working with our zettel fo
 ```
 $ wget -O yq https://github.com/mikefarah/yq/releases/download/v4.8.0/yq_linux_amd64
 $ chmod +x yq
-$ sudo mv yq /usr/local/bin
+$ sudo mv yq /usr/local/bin/yq
 ```
 
