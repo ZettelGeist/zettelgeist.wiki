@@ -1,12 +1,12 @@
 # Preamble
 
-ZettelGeist makes use of many tools to do its job. We embrace the Unix philosophy by using the best available tools to make a full notetaking, outlining, and writing system come to full realization.
+ZettelGeist makes use of many tools to do its job. We embrace the Unix philosophy by using the best available tools to make a full notetaking, outlining, and writing system come to full realization. We are grateful to these projects, without which our own efforts would not be possible.
 
 # Prerequisites
 
-Please [Install ZettelGeist](Installing-the-Tools) before spending any more time reading this page!
+Please [Install ZettelGeist](Installing-the-Tools) before spending any more time reading this page.
 
-# Tools you will want installed on your computer
+# Install these Tools
 
 ## Pandoc
 
