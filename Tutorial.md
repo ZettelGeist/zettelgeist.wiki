@@ -1,4 +1,4 @@
-\[**ZettelGeist documentation is in development and split between this page and the [User's Guide](/gs).]**
+\[**ZettelGeist documentation is in development and split between this page and the [User's Guide](Getting-Started).]**
 
 # Notetaking with ZettelGeist: a workflow
 
