@@ -1,31 +1,22 @@
-A note is nothing more than a YAML document. [Note that although this statement is still true, our note format, going forward, will be YAML *frontmatter* followed by a text document (Markdown) as the rest of the document. This change is part of the forthcoming release of ZettelGeist in Summer 2021.]
+A note (or zettel, or card) is nothing more than a Markdown document with YAML frontmatter.
 
-Please note that, hereafter, we may use the terms notes, cards, and zettels rather interchangeably. We've used other systems and sometimes find ourselves using the terminology rather freely.
+The YAML frontmatter has the following fields. All fields are optional. All fields are string data unless stated otherwise. 
 
-When we use the term _note_, please keep in mind that the term as we see it is interchangeable with _index cards_, _cards_, or _zettels_. So regardless of what terminlology you prefer, we welcome you!
+- `title`
+- `summary`
+- `comment`
+- `tags`: one or more keywords (list of string)
+- `mentions`: one or more mentions (list of string)
+- `dates`: a year and era as a nested dictionary
+- `bibtex`: bibtex, ris, or inline, subject to validity checking
+- `url`
+- `bibkey`
+- `cite`: a bibkey (from same or another zettel) and a page number (or range of page numbers)
+- `note`: usually the text you want to cite, unless you put this in the Markdown `document` element
 
-Anyway, the idea of notetaking is to keep it simple, so a note should make no assumptions about formatting whatsoever. In our view of the world, we should be able to introduce other fields but are hopeful that we have identified most of the important ones.
+In most situations, freeform text is permitted. In some situations, you will need to quote text, especially if you are using reserved YAML characters.
 
-In our current thinking, we have the following sections:
-
-- title: an optional title (string)
-- tags: one or more keywords (list of string)
-- mentions: one or more mentions (list of string)
-- dates: a year (string) and era (string) as a nested dictionary
-- bibtex, ris, or inline (string)
-- url (string)
-- bibkey (string)
-- cite: a bibkey (from same or another zettel) and a page number (or range of page numbers)
-- summary: (string) - concise summary of the note (by convention)
-- note (string) - details, usually the text you are wanting to cite
-- comment (string) - any comment you want to make about the zettel in general
-
-In most situations, freeform text is permitted. In some situations, you will need to put quotes around
-the text, especially if you are using reserved YAML characters.
-
-These all are intended to be string data, so there are no restrictions on what can be in any field; however, we will likely limit tags, mentions, dates in some way as we go forward. Fields such as bibtex, ris, or inline are also subject to validity checking.
-
-Here's an example where of a zettel where most fields are being used.
+Here's an example in which most of the YAML fields are used.
 
 ```yaml
 title: First BIB Note for Castells
@@ -79,7 +70,7 @@ note: Zettelgeist is a plaintext notetaking system designed for scholarly/resear
 It's really that simple!
 
 
-In the above example, the *new* zettel format would look like this:
+If you want to use Markdown formatting, use the `document` element instead of `note`.
 Here is a simple example of a bookmark:
 
 ```markdown
