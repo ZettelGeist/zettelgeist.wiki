@@ -141,4 +141,4 @@ Please note that ZettelGeist is a command line application built for people who 
    /path/to/zenv/bin/zettel
    ```
 
-   You may now proceed to the [User's Guide](/gs).
+   You may now proceed to the [User's Guide](https://github.com/ZettelGeist/zettelgeist/wiki/Getting-Started).
