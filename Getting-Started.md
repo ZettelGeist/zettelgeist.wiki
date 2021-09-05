@@ -112,18 +112,18 @@ Examples will be provided below for the relevant fields.
 All fields are user-defined.
 We provide suggestions based on our own workflows.
 
-### `bibkey`
+- `bibkey`
 (String.) 
 A unique identifier for the source from which you have extracted this note.
 Users of the [Better BibTex](https://retorque.re/zotero-better-bibtex/) extension for [Zotero](https://www.zotero.org/) may want to enter the Better BibTeX Citation Key in this field.
 
-### `bibtex`
+- `bibtex`
 A BibTeX citation.
 This field is redundant if you manage your bibliography with Zotero and tie note-cards to Zotero items with Better BibTeX Citation Keys in the field `bibkey`.
 Alternatively, you could manage your bibliography within ZettelGeist itself, with some zetteln that record BibTeX citations and others that record notes on those sources, using the `bibkey` field to link note-card and citation-cards. 
 <!-- ris, or inline (string) -->
 
-### `cite`
+- `cite`
 This field has two child fields, `bibkey` (redundant with the field above) and `page`.
 Values must be supplied for both child fields and placed in quotes.
 For instance:
@@ -146,42 +146,42 @@ When calling a template card with the `--file` option, the following syntax will
 
 This command retains the `bibkey` value in the input file but replaces the previous `page` value with "pp. 103-4".
 
-### `comment`
+- `comment`
 (String.)
 Any comment you want to make about the zettel in general.
 
-### `dates`
+- `dates`
 A `year` (string) and `era` (string) as a nested dictionary.
 Syntax follows `cite`.
 
-### `mentions`
+- `mentions`
 (List.)
 One or more mentions.
 Use the option `--append-mentions` and put each within quotes. 
 For instance: `--append-mentions "Sievers, Eduard" "Lachmann, Karl"`.
 
-### `note`
+- `note`
 (String.)
 This is the core element of the note card.
 Usually it is a quotation extracted from the source and page identified in the `cite` field.
 If you need greater versatility, a fuller range of characters, and more formatting options, leave the `note` field undefined and use the markdown `document` element instead.
 
-### `summary`
+- `summary`
 (String.)
 A concise summary of the note (by convention).
 
-### `tags`
+- `tags`
 (List.) 
 One or more keywords.
 Use the option `--append-tags` and put each keyword within quotes. 
 For instance: `--append-tags "Charles Babbage" "Ada Lovelace" "Victorian Era"`.
 
-### `title`
+- `title`
 (String.)
 A human-readable label for a sequence of note cards. 
 We set this label in the template card for a source and retain it in all note cards on that source.
 
-### `url`
+- `url`
 (String.)
 Useful for bookmarking websites.
 
@@ -393,7 +393,7 @@ To save this output, redirect standard output to a file with `>` or `>>`:
 ## tutorial 2: research notes
 
 In this second tutorial we will use the zettels in `zg-tutorial/zettels/rheingold-examples`.
-Enter that directory and create a database from its zettels, as described in [tutorial 1](tutorial-1-baseball).
+Enter that directory and create a database from its zettels, as described in tutorial 1.
 We will assume that the database is named `index.db`.
 
 To query this database, we need some idea of its contents.
