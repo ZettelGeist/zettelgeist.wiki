@@ -124,27 +124,13 @@ Alternatively, you could manage your bibliography within ZettelGeist itself, wit
 <!-- ris, or inline (string) -->
 
 - `cite`
-This field has two child fields, `bibkey` (redundant with the field above) and `page`.
+This field has two child fields, `bibkey` and `page`.
 Values must be supplied for both child fields and placed in quotes.
-For instance:
-
-```shell
---set-cite "FoucaultArchaeologyKnowledgeDiscourse1982" "pp. 103-4"
-```
-
-When creating a template card, enter a dummy value for `page`:
-
-```shell
---set-cite "FoucaultArchaeologyKnowledgeDiscourse1982" "p."
-```
-
+For instance: `--set-cite "FoucaultArchaeologyKnowledgeDiscourse1982" "pp. 103-4"`.
+When creating a template card, enter a dummy value for `page`: `--set-cite "FoucaultArchaeologyKnowledgeDiscourse1982" "p."`.
 When calling a template card with the `--file` option, the following syntax will update `cite` values:
-
-```shell
---set-cite "" "pp. 103-4"
-```
-
-This command retains the `bibkey` value in the input file but replaces the previous `page` value with "pp. 103-4".
+`--set-cite "" "pp. 103-4"`.
+This argument retains the `bibkey` value in the input file but replaces the previous `page` value with "pp. 103-4".
 
 - `comment`
 (String.)
