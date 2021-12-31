@@ -1,7 +1,6 @@
 # Installation
 
-ZettelGeist is a Python *application* and *library*. It can be installed from PyPI. But we encourage anyone with a bit of Python savviness to consider installing from source. We're in an active development period. A major release is planned for early summer 2021.
-
+ZettelGeist is a Python *application* and *library*. It can be installed from PyPI. But we encourage anyone with a bit of Python savviness to consider installing from source. We're in an active development period and welcome communication and contributions from users.
 
 ## Prerequisites for All Installations
 
