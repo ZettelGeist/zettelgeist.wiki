@@ -185,7 +185,7 @@ The second shows how output from the database can be fed back into `zettel` to r
 For usage, run `zimport -h` and `zfind -h`.
 This prints the full set of options recognized by each command.
 
-### `zimport`
+### zimport
 
 ```shell
 zimport --database DATABASE --dir PATH/TO/ZETTELS [--fullpath] [--validate] [--create]
@@ -193,7 +193,7 @@ zimport --database DATABASE --dir PATH/TO/ZETTELS [--fullpath] [--validate] [--c
 
 The `--create` flag takes over the operation formerly performed by the command `zcreate`.
 
-### `zfind`
+### zfind
 
 A common form of this command is
 
@@ -201,9 +201,15 @@ A common form of this command is
 zfind --database DATABASE  --query-string 'FIELD:"VALUE"...' [--count] [--show-FIELD...]
 ```
 Multiple FIELD:VALUE pairs are combined with the operators `& | !` (respectively AND, OR, NOT).
-In this form of the command, at least one optional argument is required, telling `zfind` what action to perform on the matches.
 
-Another common form of this command is
+In this first form of the `zfind` command, at least one optional argument is required, telling `zfind` what action to perform on matches.
+The argument `--count` returns the number of zetteln that match the search criteria.
+The argument `--show-FIELD` prints the specified field to standard output.
+To see all YAML fields, use `--show-all`.
+This prints the value of every YAML field used in any zettel that match the search criteria.
+To see the markdown element for matching zetteln, use `--show-document`.
+
+A second form of the `zfind` command is
 
 ```shell
 zfind --database index.db [--get-all-tags | --get-all-mentions]
