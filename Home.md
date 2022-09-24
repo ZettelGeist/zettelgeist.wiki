@@ -2,12 +2,12 @@ ZettelGeist is a terminal-based note-taking system.
 For an overview, see the [ZettelGeist homepage](https://zettelgeist.github.io/).
 
 First-time visitors should read our statement on note format (below) and instructions for [Installing the Tools](Installing-the-Tools).
-Proceed from there to the [User's Guide](Manual).
+Proceed from there to the [Manual](Manual).
 
 # The note format
 A note (or zettel, or card) is nothing more than a Markdown document with YAML frontmatter.
 
-The YAML frontmatter has the following fields. All fields are optional. All fields are string data unless stated otherwise. 
+The YAML frontmatter has the following fields. All fields are optional. All fields are string data unless stated otherwise.
 
 - `title`
 - `summary`

@@ -1,7 +1,3 @@
----
-title: User's Guide
----
-
 # Summary
 
 ZettelGeist performs two basic operations: writing note cards and retrieving them.
@@ -12,8 +8,8 @@ We will turn then to `zimport` and `zfind`, the tools for collecting cards into 
 
 # Prerequisites
 
-This user's guide assumes that you have installed ZettelGeist and confirmed its tools are available in a Python virtual environment.
-See the [Installing the Tools](Installing-the-Tools) page for instructions. 
+This manual assumes that you have installed ZettelGeist and confirmed its tools are available in a Python virtual environment.
+See the [Installing the Tools](Installing-the-Tools) page for instructions.
 You must source the virtual environment to use ZettelGeist.
 We will assume that your virtual environment is named `zenv`.
 
@@ -56,7 +52,7 @@ To write this output to a file, invoke the `--save` option:
 ```
 
 A basic ZettelGeist workflow consists in writing a template-card to be invoked and edited in subsequent iterations.
-Here is an example: 
+Here is an example:
 
 ```shell
 (zenv) $ zettel --file template.yaml --set-note "A Zettel with a note" --name timestamp
@@ -111,20 +107,20 @@ In this section we provide a full list of ZettelGeist fields and the operations 
 
 For fields with a string value, the option `--set-<FIELD>` inputs a value for that field, as we saw in the previous section.
 For fields with a list value, use the `--append-<FIELD>` and place each value within quotes.
-Examples will be provided below for the relevant fields. 
+Examples will be provided below for the relevant fields.
 
 All fields are user-defined.
 We provide suggestions based on our own workflows.
 
 - `bibkey`
-(String.) 
+(String.)
 A unique identifier for the source from which you have extracted this note.
 Users of the [Better BibTex](https://retorque.re/zotero-better-bibtex/) extension for [Zotero](https://www.zotero.org/) may want to enter the Better BibTeX Citation Key in this field.
 
 - `bibtex`
 A BibTeX citation.
 This field is redundant if you manage your bibliography with Zotero and tie note-cards to Zotero items with Better BibTeX Citation Keys in the field `bibkey`.
-Alternatively, you could manage your bibliography within ZettelGeist itself, with some zetteln that record BibTeX citations and others that record notes on those sources, using the `bibkey` field to link note-card and citation-cards. 
+Alternatively, you could manage your bibliography within ZettelGeist itself, with some zetteln that record BibTeX citations and others that record notes on those sources, using the `bibkey` field to link note-card and citation-cards.
 <!-- ris, or inline (string) -->
 
 - `cite`
@@ -147,7 +143,7 @@ Syntax follows `cite`.
 - `mentions`
 (List.)
 One or more mentions.
-Use the option `--append-mentions` and put each within quotes. 
+Use the option `--append-mentions` and put each within quotes.
 For instance: `--append-mentions "Sievers, Eduard" "Lachmann, Karl"`.
 
 - `note`
@@ -161,14 +157,14 @@ If you need greater versatility, a fuller range of characters, and more formatti
 A concise summary of the note (by convention).
 
 - `tags`
-(List.) 
+(List.)
 One or more keywords.
-Use the option `--append-tags` and put each keyword within quotes. 
+Use the option `--append-tags` and put each keyword within quotes.
 For instance: `--append-tags "Charles Babbage" "Ada Lovelace" "Victorian Era"`.
 
 - `title`
 (String.)
-A human-readable label for a sequence of note cards. 
+A human-readable label for a sequence of note cards.
 We set this label in the template card for a source and retain it in all note cards on that source.
 
 - `url`
@@ -221,10 +217,10 @@ zfind --database index.db [--get-all-tags | --get-all-mentions]
 
 This form of the command writes all tags (or all mentions) to standard output.
 
-## tutorial 1: baseball
+## Tutorial 1: baseball
 
-To illustrate the function of these tools, we use sample zettels published 
-at https://github.com/ZettelGeist/zg-tutorial.git. 
+To illustrate the function of these tools, we use sample zettels published
+at https://github.com/ZettelGeist/zg-tutorial.git.
 Download the repository with `git clone`:
 
 ```shell
@@ -232,7 +228,7 @@ $ git clone https://github.com/ZettelGeist/zg-tutorial.git
 ```
 
 This creates a new directory `zg-tutorial`.
-Enter `zg-tutorial/zettels/baseball` and list its contents: 
+Enter `zg-tutorial/zettels/baseball` and list its contents:
 
 ```shell
 $ cd zg-tutorial/zettels/baseball
@@ -272,12 +268,12 @@ We will now import the cards into a database.
 (zenv) $ zimport --database mlb.db --dir . --create --fullpath
 ```
 
-This command 
+This command
 
 1. creates a new database `mlb.db` (first deleting any existing database with that name)
 2. populates that database with all zetteln in the working directory (including child-directories)
 3. records the full path of each input file
- 
+
 We are now ready to run queries on the database and selectively retrieve cards from it.
 
 ### Run queries
@@ -292,7 +288,7 @@ The options `--count` and `--show-<FIELD>` tell `zfind` what to do with matches:
 These output options may be combined. `--show-<FIELD>` may be repeated with different fields.
 
 The basic syntax of `--query-string` is `'KEY:"VALUE"'`.
-This syntax is illustrated in the following examples: 
+This syntax is illustrated in the following examples:
 
 1. To find how many cards mention Chicago in the `summary` field
 
@@ -380,13 +376,13 @@ note: |
   71-year National League pennant drought and a 108-year World Series championship drought,
 ```
 
-To save this output, redirect standard output to a file with `>` or `>>`: 
+To save this output, redirect standard output to a file with `>` or `>>`:
 
 ```shell
 (zenv) $ zfind --database mlb.db --query-string 'note:"Cubs"' --show-note > new-file.txt
 ```
 
-## tutorial 2: research notes
+## Tutorial 2: research notes
 
 In this second tutorial we will use the zettels in `zg-tutorial/zettels/rheingold-examples`.
 Enter that directory and create a database from its zettels, as described in tutorial 1.
@@ -433,7 +429,7 @@ To identify the files to be revised, add the option `--show-filename` to the com
 Suppose, however, that we want to add a new tag to all 66 cards with the tag "Turning".
 For this, we want automation.
 
-### Adding tags to multiple Zettels 
+### Adding tags to multiple zettels
 
 To a get list of filenames from search results, use `grep`:
 
@@ -450,7 +446,7 @@ To add the tag `crypoanalysis` to each of the files, use this shell loop:
 $ for filename in $(zfind --database index.db --query-string 'tags:"Turing" & note:"Enigma"' --show-filename | grep zg-tutorial) \
 do \
    zettel --file $filename --append-tags "crypoanalysis" --in-place \
-done 
+done
 ```
 
 To view the results, run `git status` and `git diff`.
