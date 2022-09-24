@@ -1,3 +1,7 @@
+---
+title: User's Guide
+---
+
 # Summary
 
 ZettelGeist performs two basic operations: writing note cards and retrieving them.

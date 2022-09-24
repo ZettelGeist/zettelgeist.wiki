@@ -1,45 +1,89 @@
-# Overview
+ZettelGeist is a terminal-based note-taking system.
+For an overview, see the [ZettelGeist homepage](https://zettelgeist.github.io/).
 
-ZettelGeist is a plaintext note-taking system, inspired by the [ZettelKasten Method](http://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/).
+First-time visitors should read our statement on note format (below) and instructions for [Installing the Tools](Installing-the-Tools).
+Proceed from there to the [User's Guide](Manual).
 
-# How to Get Started Now
+# The note format
+A note (or zettel, or card) is nothing more than a Markdown document with YAML frontmatter.
 
-First-time visitors should read our statement on [Note Format](The-Zettel-format) and instructions for [Installing the Tools](Installing-the-Tools).
+The YAML frontmatter has the following fields. All fields are optional. All fields are string data unless stated otherwise. 
 
-Proceed from there to [Getting Started](Getting-Started).
+- `title`
+- `summary`
+- `comment`
+- `tags`: one or more keywords (list of string)
+- `mentions`: one or more mentions (list of string)
+- `dates`: a year and era as a nested dictionary
+- `bibtex`: bibtex, ris, or inline, subject to validity checking
+- `url`
+- `bibkey`
+- `cite`: a bibkey (from same or another zettel) and a page number (or range of page numbers)
+- `note`: usually the text you want to cite, unless you put this in the Markdown `document` element
 
-# Related Work and Inspiration
+In most situations, freeform text is permitted. In some situations, you will need to quote text, especially if you are using reserved YAML characters.
 
-The project founders have both been interested in taking notes long before discovering ZettelKasten and have experimented with various systems. We really like the thought process behind ZettelKasten, however, and think it is ahead of its time by being *less is more* in its focus. Although ZettelGeist is a powerful system, we consider it to be an *incarnation* of a ZettelKaasten system, and there are many potential valid implementations thereof.
+Here's an example in which most of the YAML fields are used.
 
-# YAML and/or Markdown
+```yaml
+---
+title: First BIB Note for Castells
+tags:
+  - Castells
+  - Network Society
+  - Charles Babbage is Awesome
+  - Charles Didn't do Everything
+mentions:
+  - gkt
+  - dbdennis
+dates:
+  year: "2016"
+  era: "AD"
+cite:
+  bibkey: Castells Rise 2016
+  page: ii-iv
+comment: This is my first zettel but my comments have nothing to do with the note itself.
+summary: Lorem ipsum rocks. This is a summary of what you see in the note field.
+note: |
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eleifend est sed diam maximus rutrum. Quisque sit amet imperdiet odio, id tristique libero. Aliquam viverra convallis mauris vel tristique. Cras ac dolor non risus porttitor molestie vel at nisi. Donec vitae finibus quam. Phasellus vehicula urna sed nibh condimentum, ultrices interdum velit eleifend. Nam suscipit dolor eu rutrum fringilla. Sed pulvinar purus purus, sit amet venenatis enim convallis a. Duis fringilla nisl sit amet erat lobortis dictum. Nunc fringilla arcu nec ex blandit, a gravida purus commodo. Vivamus lacinia tellus dui, vel maximus lacus ornare id.
 
-As its name suggests, ZettelGeist implements the *spirit* of ZettelKasten; the key feature of our approach is to work from plaintext files.
-We are inspired by [pandoc](https://pandoc.org/) and [Jekyll](https://jekyllrb.com/), systems that employ Markdown and YAML to create elegant and well structured documents.
-We started even more simply by using YAML alone, without Markdown, but have since reintroduced Markdown (optionally) for those who find YAML too limited.
+  Vivamus euismod justo sit amet luctus bibendum. Integer non mi ullamcorper enim fringilla vulputate sit amet in urna. Nullam eu sodales ipsum. Curabitur id convallis ex. Duis a condimentum lorem. Nulla et urna massa. Duis in nibh eu elit lobortis vehicula. Mauris congue mauris mollis metus lacinia, ut suscipit mi egestas. Donec luctus ante ante, eget viverra est mollis vitae.
 
-Most visitors to this site will know that [YAML](https://en.wikipedia.org/wiki/YAML) is a computer-readable data format designed to be maximally legible to humans (compared to other approaches, e.g. JSON, which has more rigid syntax requirements not ideal for note-taking).
-These features make YAML (+Markdown) a perfect format for basic notetaking.
+  Vivamus in purus in erat dictum scelerisque. Aliquam dictum quis ligula ac euismod. Mauris elementum metus vel scelerisque feugiat. Vivamus bibendum massa eu pellentesque sodales. Nulla nec lacus dolor. Donec scelerisque, nibh sed placerat gravida, nunc turpis tristique nibh, ac feugiat enim massa ut eros. Nulla finibus, augue egestas hendrerit accumsan, tellus augue tempor eros, in sagittis dolor turpis nec mi. Nunc fringilla mi non malesuada aliquet.
+bibkey:
+  Castells Rise 1996
+bibtex: |
+  @book{castells_rise_1996,
+    address = {Cambridge, Mass.},
+    series = {Castells, {Manuel}, 1942- {Information} age . v},
+    title = {The rise of the network society},
+    isbn = {978-1-55786-616-5},
+    language = {eng},
+    publisher = {Blackwell Publishers},
+    author = {Castells, Manuel},
+    year = {1996},
+    keywords = {Information networks., Information society., Information technology Economic aspects., Information technology Social aspects., Technology and civilization.}
+  }
+---
+```
 
-In ZettelGeist, YAML plays a central role for organizing the *metadata* of a Zettel, while users can include Markdown by writing YAML frontmatter at the beginning and including Markdown as the rest of the document. The use of Markdown, however, is *completely optional*.
-This approach follows many of the variants of Markdown, including Pandoc markdown, but our use of front-matter is specifically in support of notetaking as opposed to producing output documents. Of course, we are writing actual books with this, so we will be including recipes to explain how to produce round-trip editable documents from your zetteln.
+Here is a simple example of a bookmark:
 
-# How to use ZettelGeist
+```yaml
+---
+title: Zettelgeist.com
+url: http://zettelgeist.com
+note: Zettelgeist is a plaintext notetaking system designed for scholarly/research purposes.
+---
+```
 
-Technically, you can start using our tools *without* using our tools. After all, it's plaintext, so you can start writing and incorporating elements of ZettelGeist and install the tools once you need to perform queries and various transformations on your notes (zetteln):
+If you want to use Markdown formatting, use the `document` element instead of `note`.
+Here is a simple example of a bookmark:
 
-- Follow the traditional and ever-valid methods of scholarly note-taking: write research note-cards with a **title**, some **keywords**, a **quotation** (with optional **comment** or **summary**), and **bibliographical citation** (such as the book or article title and page number).
-
-- Store your research notes safely and sustainably. You can keep your notes anywhere, but we strongly recommend using [GitHub](https://github.com). This allows you to do version control (as if your notes were source code) and work on collaborative writing projects as well.
-
-- Retrieve and browse notes on a particular topic.
-
-- Pull and organize notes to be used in writing a scholarly book or article.
-
-These best practices for these research activities were developed and refined long before the advent of personal computers.
-ZettelGeist merges the traditional techniques into the computer world.
-
-ZettelGeist is the missing link between applications for managing bibliography ([Zotero](https://www.zotero.org/) is our favorite) and [plain-text workflows for scholarly writing](https://pandoc.org/MANUAL.html#citations).
-
-
-New to the world of plaintext writing? Start with our [GDocs Tutorial](Writing-with-Google-Docs).
+```markdown
+---
+title: Zettelgeist.com
+url: http://zettelgeist.com
+---
+Zettelgeist is a plaintext notetaking system designed for scholarly/research purposes.
+```
