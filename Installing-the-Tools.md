@@ -77,7 +77,7 @@ See [Creation of virtual environments](https://docs.python.org/3/library/venv.ht
    /path/to/zenv/bin/zettel
    ```
 
-   You may now proceed to the [User's Guide](/gs).
+   You may now proceed to the [Manual](Manual).
 
 # Installation for developer-users
 
