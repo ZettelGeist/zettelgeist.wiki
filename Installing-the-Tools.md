@@ -116,10 +116,10 @@ See [Creation of virtual environments](https://docs.python.org/3/library/venv.ht
   $ git clone https://github.com/ZettelGeist/zettelgeist
   ```
 
-4. Install ZettelGeist. You will see a good amount of output, which varies by platform. (This is omitted to keep the docs looking beautiful.)
+4. Install ZettelGeist. From the ZettelGeist source directory run
 
   ```shell
-  $ python setup.py build install
+  $ python -m pip install .
   ```
 
 5. Verify the installation
